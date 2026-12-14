@@ -1,6 +1,6 @@
 ```bash
 $ whoami
-Vinícius Fascina Bredariol — Full Stack Developer · Itatiba, SP 🇧🇷
+Vinícius Fascina Bredariol — Full Stack Developer · Itatiba, SP, Brazil
 
 $ cat about.txt
 6+ years building and running business systems end to end:
@@ -8,7 +8,7 @@ requirements → code → cloud deploy → user support.
 Currently the only developer in an infrastructure team, owning every in-house system.
 ```
 
-### 🛠️ Stack
+### Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -25,7 +25,7 @@ Currently the only developer in an infrastructure team, owning every in-house sy
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-### 🚀 Featured projects
+### Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -35,7 +35,7 @@ Currently the only developer in an infrastructure team, owning every in-house sy
 
 > Private projects: code is closed because they run on my own data and network. Happy to demo them in an interview.
 
-### 🎓 University team projects (USF)
+### University team projects (USF)
 
 [kanban-board](https://github.com/GustavoBarcaro/kanban-board-usf) ·
 [kanban backend](https://github.com/GustavoBarcaro/be-kanban-usf) ·
@@ -44,14 +44,13 @@ Currently the only developer in an infrastructure team, owning every in-house sy
 [witchy](https://github.com/GustavoBarcaro/witchy) ·
 [sys-vendas-limpeza](https://github.com/GustavoBarcaro/sys-vendas-limpeza)
 
-### 📚 Right now
+### Right now
 
 - Studying for **AWS Solutions Architect – Associate**
 - Postgrad in Information Security · Specialization in IT Strategic Management
-- 🇬🇧 English C1 · 🇪🇸 Spanish C1 · open to **remote** roles
+- English C1 · Spanish C1 · open to **remote** roles
 
-### 📫 Contact
+### Contact
 
 [![Email](https://img.shields.io/badge/vinicius.fascina@outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:vinicius.fascina@outlook.com)
-<!-- Troque SEU-USUARIO pelo seu usuário do LinkedIn e apague esta linha -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-bredariol-53b417197)
