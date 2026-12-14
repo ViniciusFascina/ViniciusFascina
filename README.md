@@ -18,6 +18,7 @@ Currently the only developer in an infrastructure team, owning every in-house sy
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -30,7 +31,7 @@ Currently the only developer in an infrastructure team, owning every in-house sy
 | Project | What it does | Stack |
 |---|---|---|
 | **Central IoT** · _private_ | Local hub + mobile app to control every smart device in the house (Tuya plugs, Magic Home LED strips) over MQTT | Python · MQTT · Flutter |
-| **Personal Finance** · _private_ | Imports bank statements (OFX), auto-categorizes transactions and builds monthly reports | <!-- preencha a stack do projeto --> |
+| **Personal Finance** · _private_ | Imports bank statements (OFX), normalizes and categorizes transactions with editable rules, builds monthly reports. Web UI + CLI with **zero external dependencies**: native Node APIs only, including a hand-written multipart parser | Node.js · node:sqlite · node:http · vanilla JS |
 | [**formulario_ceia**](https://github.com/ViniciusFascina/formulario_ceia) | Order form + admin panel for a T-shirt fundraiser: order tracking, payment status, Excel export | Node.js · Express · PostgreSQL |
 
 > Private projects: code is closed because they run on my own data and network. Happy to demo them in an interview.
